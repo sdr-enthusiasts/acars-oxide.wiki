@@ -6,8 +6,6 @@ Anyone bored, monitor ACARS, and want to preview the ACARS/VDLM/Everything-else-
       tty: true
       container_name: acarsoxide
       restart: always
-      depends_on:
-        - readsb
       labels:
         - "autoheal=true"
       devices:
