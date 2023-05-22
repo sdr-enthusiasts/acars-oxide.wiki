@@ -49,7 +49,7 @@ Lastly, what is in store for Oxide? In no particular order:
 * Create unit testing to ensure I don't introduce bugs that cause Oxide to stop hearing all of the messages it should.
 * Clean up the code base with better variable names. I followed acarsdec's naming...."""conventions"""....just so I could ensure Oxide was doing what acarsdec was.
 * Create a small program to take in data from both acarsdec and Oxide to see if Oxide is missing any messages. This would require multiple SDRs, ideally on the same antenna, but will be valuable data.
-* Formalizing an output format that encapsulates all of the data ACARS Hub, Airframes, and any other consumer could fathomably want. At least, that's the goal. I'll take my queues from Kevin at Airframes, the community, etc. I would love to see a unified format that we all can use, evolve as we learn, etc. Kevin, lets talk :)
+* Formalizing an output format that encapsulates all of the data ACARS Hub, Airframes, and any other consumer could fathomably want. At least, that's the goal. I'll take my queues from Kevin at Airframes, the community, etc. I would love to see a unified format that we all can use, evolve as we learn, etc. I have no interesting in creating another format that may or may not be supported by Airframes, and bespoke only to my purposes with ACARS Hub. Kevin, lets talk :)
 * Related to above, integrate the new format in to ACARS Hub. This will happen in the big rewrite of ACARS Hub, not before, and that project is slowly moving along.
 * Support Airspy as well as RTL-SDRs.
 * Potentially rewrite librtlsdr fully in rust to avoid pitfalls of librtlsdr
